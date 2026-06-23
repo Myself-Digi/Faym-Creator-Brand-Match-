@@ -1,0 +1,10 @@
+# Exclude bulky documents and reports
+Faym_Creator_Economy_Report.docx
+Faym_Creator_Economy_Report.pdf
+User research doc (Lucent).pdf
+
+# Exclude Python caching and build directories
+__pycache__/
+engine/__pycache__/
+.streamlit/
+*.pyc
